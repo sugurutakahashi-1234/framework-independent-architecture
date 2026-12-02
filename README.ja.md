@@ -46,7 +46,7 @@ Swift Package Manager におけるモジュールの分割は通常、機能に�
 
 以下のリンク先のリポジトリには、実際のプロジェクトにFIAのコンセプトを適用したサンプルコードが含まれています。これらの例は、FIA の設計原則をよりよく理解し、自身のプロジェクトに適用するのに役立ちます。
 
-- [framework-independent-architecture/FIASmaple](https://github.com/suguruTakahashi-1234/framework-independent-architecture/tree/main/FIASmaple) (this repository)
+- [framework-independent-architecture/FIASmaple](https://github.com/suguruTakahashi-1234/framework-independent-architecture/tree/main/FIASample) (this repository)
 - [FIA Practical Sample](https://github.com/suguruTakahashi-1234/fia-practical-sample.git)
 
 > [!NOTE]
@@ -205,7 +205,7 @@ final class LicenseListPresenter<Dependency: LicenseListPresenterDependency> {
     
     private let dependency: Dependency
     
-    init(dependency: dependency) {
+    init(dependency: Dependency) {
         self.dependency = dependency
     }
 
@@ -253,7 +253,7 @@ public final class MockLicenseDriver: LicenseDriverProtocol {
 }
 ```
 
-※ UseCase, Interactor は Presenter での複雑な処理をまとめる用途で用いられます。今回のケースでは UseCase, Interactor は採用していないため、[こちら](https://github.com/suguruTakahashi-1234/framework-independent-architecture)のより実践的なサンプルプロジェクトで確認してください。
+※ UseCase, Interactor は Presenter での複雑な処理をまとめる用途で用いられます。今回のケースでは UseCase, Interactor は採用していないため、[こちら](https://github.com/suguruTakahashi-1234/fia-practical-sample)のより実践的なサンプルプロジェクトで確認してください。
 
 </details>
 

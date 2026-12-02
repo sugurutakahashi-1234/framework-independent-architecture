@@ -205,7 +205,7 @@ final class LicenseListPresenter<Dependency: LicenseListPresenterDependency> {
     
     private let dependency: Dependency
     
-    init(dependency: dependency) {
+    init(dependency: Dependency) {
         self.dependency = dependency
     }
 
@@ -253,7 +253,7 @@ public final class MockLicenseDriver: LicenseDriverProtocol {
 }
 ```
 
-※ UseCase, Interactor is used to organize complex processing in Presenter. Since UseCase, Interactor is not used in this case, please refer to the more practical sample project [here](https://github.com/suguruTakahashi-1234/framework-independent-architecture).
+※ UseCase, Interactor is used to organize complex processing in Presenter. Since UseCase, Interactor is not used in this case, please refer to the more practical sample project [here](https://github.com/suguruTakahashi-1234/fia-practical-sample).
 
 </details>
 
