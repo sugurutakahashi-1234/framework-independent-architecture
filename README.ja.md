@@ -46,8 +46,9 @@ Swift Package Manager におけるモジュールの分割は通常、機能に�
 
 以下のリンク先のリポジトリには、実際のプロジェクトにFIAのコンセプトを適用したサンプルコードが含まれています。これらの例は、FIA の設計原則をよりよく理解し、自身のプロジェクトに適用するのに役立ちます。
 
-- [framework-independent-architecture/FIASmaple](https://github.com/suguruTakahashi-1234/framework-independent-architecture/tree/main/FIASample) (this repository)
+- [framework-independent-architecture/FIASample](https://github.com/suguruTakahashi-1234/framework-independent-architecture/tree/main/FIASample) (this repository)
 - [FIA Practical Sample](https://github.com/suguruTakahashi-1234/fia-practical-sample.git)
+- [Advanced FIA Practical Sample](https://github.com/suguruTakahashi-1234/advanced-fia-practical-sample)（FIA Practical Sample の Swift 6 版）
 
 > [!NOTE]
 > FIA のアーキテクチャを採用したさらなるサンプルコードを募集しています。自身のプロジェクトで FIA を採用した場合、ぜひリポジトリのリンクを共有してください。共有されたプロジェクトは、このセクションで紹介します。

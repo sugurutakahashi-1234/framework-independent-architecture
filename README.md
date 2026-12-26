@@ -25,7 +25,7 @@ The circular architecture in the figure below also illustrates the inward-lookin
 <img src="./assets/drawio/architecture_circle.drawio.svg"/>
 </div>
 
-The "Framework" in the Framework-Independent Architecture (FIA) refers to the "Framework Layer" in the figure and corresponds to the outermost layer of the Clean Architecture. This layer is also called the Data Access Layer or Infrastructure Layer and depends on details such as external frameworks, databases, network communications, etc. In FIA, this layer is positioned as a Non-Clean Area. FIA positions this layer as a Non-Clean Area and adopts a structure where the development Application Layer is kept clean, while only the production Application Layer depends on the Non-Clean Area. This approach aims to reduce application build time during development.
+The "Framework" in the Framework-Independent Architecture (FIA) refers to the "Framework Layer" in the figure and corresponds to the outermost layer of the Clean Architecture. This layer is also called the Data Access Layer or Infrastructure Layer and depends on details such as external frameworks, databases, network communications, etc. FIA positions this layer as a Non-Clean Area and adopts a structure where the development Application Layer is kept clean, while only the production Application Layer depends on the Non-Clean Area. This approach aims to reduce application build time during development.
 
 ## Swift Package Manager enables FIA
 
@@ -48,6 +48,7 @@ The following links are repositories containing sample code that apply FIA conce
 
 - [framework-independent-architecture/FIASample](https://github.com/suguruTakahashi-1234/framework-independent-architecture/tree/main/FIASample) (this repository)
 - [FIA Practical Sample](https://github.com/suguruTakahashi-1234/fia-practical-sample.git)
+- [Advanced FIA Practical Sample](https://github.com/suguruTakahashi-1234/advanced-fia-practical-sample) (the Swift 6 version of FIA Practical Sample)
 
 > [!NOTE]
 > We are looking for more sample code that employs the FIA architecture. If you have adopted FIA in your own project, please share the repository link. Shared projects will be featured in this section.
